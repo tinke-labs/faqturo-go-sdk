@@ -8041,6 +8041,10 @@
           "documentSummary" : {
             "$ref" : "#/components/schemas/DocumentSummaryDto"
           },
+          "clientId" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
           "clientName" : {
             "type" : "string"
           },

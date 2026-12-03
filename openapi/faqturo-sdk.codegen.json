@@ -2427,6 +2427,10 @@
           "branchCode": {
             "type": "string"
           },
+          "clientId": {
+            "format": "int64",
+            "type": "integer"
+          },
           "clientName": {
             "type": "string"
           },
