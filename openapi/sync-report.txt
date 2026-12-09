@@ -1,7 +1,7 @@
-Backend SHA: 65e12b7522da5ef8dabddddc29c6b9e9c1d25b38
- endpoint_contract_test.go        |   3 +
- faqturo.gen.go                   | 733 +++++++++++++++++++++++++++++++++++++--
- openapi/faqturo-sdk.codegen.json | 302 ++++++++++++++++
- openapi/faqturo-sdk.json         | 272 ++++++++++++++-
- openapi/sync-report.txt          |   5 +-
- 5 files changed, 1280 insertions(+), 35 deletions(-)
+Backend SHA: cad77b0d25d0096d4f95bd4940578c796bce4afd16880f213365aca22b5b34df
+ endpoint_contract_test.go        | 20 ++++++++++----------
+ faqturo.gen.go                   |  1 +
+ openapi/faqturo-sdk.codegen.json |  4 ++++
+ openapi/faqturo-sdk.json         |  8 ++++++--
+ openapi/sync-report.txt          |  8 +-------
+ 5 files changed, 22 insertions(+), 19 deletions(-)
